@@ -1,0 +1,44 @@
+#container {
+  padding-block: 40px;
+  .content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    .list {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      .card {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 200px;
+        height: 200px;
+        border: 1px solid rgb(163, 162, 162);
+        border-radius: 5px;
+        color: rgb(163, 162, 162);
+        position: relative;
+        transition: 0.3s;
+        &:hover {
+            background: #000000af;
+        }
+        .text {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 20px;
+          .move {
+            opacity: 0;
+          }
+        }
+      }
+      .card:hover .move {
+        opacity: 1;
+        color: rgb(163, 162, 162);
+      }
+    }
+  }
+}
